@@ -121,7 +121,7 @@ License
 
 MIT License
 Author
-@Joelyyyyy
+@T4nyaaa
 
 Contributing
 
