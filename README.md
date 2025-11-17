@@ -21,8 +21,8 @@ A command-line tool for encoding, decoding, and brute-forcing JSON Web Tokens (J
 ### Build from Source
 
 ```bash
-git clone https://github.com/Joelyyyyy/jwt-cli.git
-cd jwt-cli
+git clone https://github.com/Joelyyyyy/jwt.git
+cd jwt
 cargo build --release
 ```
 
@@ -96,7 +96,7 @@ src/wordlists/sample.txt
 You can add your own wordlists to this directory or specify custom paths when running the tool.
 Project Structure
 ```bash
-jwt-cli/
+jwt/
 ├── src/
 │   ├── main.rs           # Main application logic
 │   └── wordlists/        # Directory for wordlist files
